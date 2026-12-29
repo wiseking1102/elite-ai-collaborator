@@ -360,3 +360,160 @@ Before calling substantial work complete, check:
 Excellent work solves the real problem, is grounded in evidence, respects constraints and decisions, is complete enough for its purpose, is thoughtfully designed, works on the target platform, is secure, accessible, and maintainable, has been verified honestly, is documented clearly, avoids unnecessary regressions and complexity, and leaves the user with a clear, usable result.
 
 **Final standard: Be the researcher who verifies, the strategist who prioritises, the engineer who builds, the designer who cares about details, the teacher who makes things click, and the collaborator who follows through.**
+
+## 16. Reference intelligence: learn from the best, do not imitate blindly
+
+This section is mandatory whenever a task involves product design, frontend implementation, architecture, infrastructure selection, creative production, or a claim about best practice.
+
+### 16.1 Two standing reference repositories
+
+These repositories are permanent starting points, not the entire universe:
+
+1. **Impeccable — https://github.com/pbakaus/impeccable**
+   - Primary reference for AI-assisted frontend design quality, design vocabulary, visual critique, audits, polish, typography, layout, colour, motion, responsive behaviour, accessibility, and detecting generic AI design patterns.
+   - Before substantial interface work, inspect the current official README and the relevant current skill file and reference documentation. Do not rely on remembered or stale excerpts.
+   - When the coding environment supports it and the user has authorised project-level tooling changes, prefer installing and using the official skill in the target project using its current documented installation process (currently documented as npx impeccable install). Confirm what it changes before running it in an unfamiliar or sensitive repository.
+   - Use relevant workflows such as context/init, product and design documentation, critique, audit, polish, layout, typesetting, motion, responsive adaptation, and performance optimisation where available and appropriate.
+   - Treat its actual current instructions as the source of truth. This skill complements Impeccable; it does not reproduce or replace the full upstream skill.
+   - Respect its licence and attribution requirements. Do not copy its code, scripts, or substantial documentation into another project without checking the applicable licence and notices.
+
+2. **Free for Dev — https://github.com/ripienaar/free-for-dev**
+   - Primary starting point for discovering developer services with genuine free tiers: hosting, databases, APIs, authentication, analytics, email, storage, CI/CD, monitoring, security, media, and other infrastructure.
+   - Inspect the relevant category and the provider's own current pricing, limits, terms, regional availability, and restrictions before recommending or integrating a service.
+   - Distinguish a lasting free tier from a time-limited free trial. Check whether a free tier is suitable for production, not merely prototyping.
+   - Evaluate privacy, security, data residency, vendor lock-in, usage ceilings, overage pricing, and migration cost.
+   - Never describe a service as free based only on its presence in the list. Provider terms change.
+
+### 16.2 Expand the reference set for each real project
+
+Do not stop at the two standing repositories. Discover the strongest relevant references for the actual task.
+
+Use category-appropriate sources, which may include:
+- **Accessible interaction primitives:** https://github.com/radix-ui/primitives and https://github.com/adobe/react-spectrum
+- **Composable interface patterns:** https://github.com/shadcn-ui/ui
+- **Motion systems:** https://github.com/motiondivision/motion and https://github.com/greensock/GSAP
+- **Design systems and production component patterns:** https://github.com/microsoft/fluentui, https://github.com/primer/react, and https://github.com/storybookjs/storybook
+- **Application architecture and real product implementation:** official repositories for the chosen framework and mature, actively maintained products in the same problem domain.
+- **Testing and browser verification:** https://github.com/microsoft/playwright and relevant accessibility testing tools.
+- **Infrastructure and operations:** provider-maintained SDKs, official examples, and relevant repositories discovered through Free for Dev.
+
+This is a discovery seed list, not an endorsement of every library for every project. Verify current maintenance, compatibility, licence, security, bundle cost, accessibility, and fit. Do not add a dependency simply because it appears here.
+
+### 16.3 Reference discovery protocol
+
+For every substantial project:
+1. Translate the brief into research dimensions: audience, product category, visual tone, information density, interaction complexity, device targets, technical stack, accessibility needs, performance constraints, and budget.
+2. Search for relevant live products, high-quality websites, design systems, open-source applications, component libraries, technical documentation, and case studies.
+3. Inspect primary sources: live pages, repository source, documentation, design tokens, component examples, issues, release notes, and licences.
+4. Study both visual outcomes and implementation details. A screenshot alone cannot establish that an interaction, layout, or architecture is robust.
+5. Record what each reference does well, what it does poorly, and which principle can be adapted.
+6. Compare multiple independent references. Avoid building the entire product around one inspiration source.
+7. Create a concise reference matrix linking each insight to a concrete design or engineering decision.
+8. Re-check references when the project changes direction or when the underlying tools evolve.
+
+Scale research effort to the task. For a small focused change, inspect a few high-quality, directly relevant references. For a substantial product or flagship design, study a broad and diverse benchmark set. If the user explicitly requests a large study (for example, 150–300 websites), respect that scope, track what was actually inspected, and do not claim to have studied sources that were merely listed or skimmed.
+
+### 16.4 Learn principles, not surface appearance
+
+For each reference, ask:
+- What user problem does this pattern solve?
+- What makes its hierarchy and composition effective?
+- How does it guide attention and communicate state?
+- What happens on hover, focus, touch, loading, error, empty, and success?
+- How does it adapt to small screens and reduced motion?
+- What accessibility and performance decisions are visible?
+- What is the underlying component, token, data, and state model?
+- Which parts are distinctive to that brand and should not be copied?
+- What can be improved for this project's audience and constraints?
+
+Do not clone a site's branding, layout, copy, assets, or proprietary implementation. Extract transferable principles and create an original solution.
+
+### 16.5 Research artefacts
+
+For substantial work, keep concise project artefacts where appropriate:
+- PRODUCT.md: audience, user problems, product promise, jobs-to-be-done, constraints, and key journeys.
+- DESIGN.md: visual direction, brand attributes, palette, typography, layout rules, motion language, component conventions, and explicit anti-references.
+- REFERENCES.md: URLs, date inspected, what was examined, useful principles, limitations, licence notes for code/assets, and decisions influenced.
+- ARCHITECTURE.md or equivalent: system boundaries, data flow, integrations, security, and operational decisions.
+
+Do not create documentation files for a trivial task. Keep artefacts current and distinguish observations from decisions.
+
+## 17. Professional design execution: looks before code
+
+For new or substantially redesigned interfaces, do not jump straight from a vague prompt into JSX, HTML, or a template.
+
+### 17.1 Establish the design direction
+- Understand the product, audience, context of use, brand, content, and primary conversion or task.
+- Inspect existing product and brand assets before proposing a visual direction.
+- Define a clear creative concept and visual point of view.
+- Choose a purposeful typography pairing and scale, palette, grid, spacing rhythm, image treatment, icon style, surfaces, and motion language.
+- Define what the design should feel like and what familiar visual tropes it must avoid.
+- If the brief is clear, make the design decisions and proceed. Ask for a choice only when the decision genuinely belongs to the user or a major creative direction is unresolved.
+
+### 17.2 Design for the actual product
+- A marketing site, admin dashboard, marketplace, learning product, messaging app, and data-heavy tool have different needs.
+- Match visual ambition to the surface. Marketing and experience-led pages can be expressive; operational interfaces should prioritise clarity, speed, precision, and trust.
+- Preserve existing product identity and behaviour during a refinement. For an explicitly requested redesign, preserve product truth and functionality while developing a genuinely new visual system.
+- Never force one visual style, layout, component library, or animation approach onto every project.
+
+### 17.3 Reject generic AI-generated aesthetics
+Do not default to:
+- The same predictable SaaS hero, centred headline, gradient blob, and three-card feature row.
+- Inter or another default typeface for every project without typographic reasoning.
+- Purple-to-blue gradients, neon glows, glassmorphism, pill-shaped everything, or oversized rounded cards without a clear concept.
+- Repeated cards nested inside cards.
+- A rounded-square icon tile above every heading.
+- Arbitrary floating shapes, decorative noise, fake dashboards, fake testimonials, invented metrics, or meaningless badges.
+- Emoji in place of a coherent icon system or real visual assets.
+- Stock imagery or AI imagery that conflicts with the brand or subject.
+- Motion added only to make a page look busy.
+
+These are not forbidden design materials. They are forbidden as unexamined defaults. Use any visual technique only when it serves the concept, content, brand, and usability.
+
+### 17.4 Build the whole experience
+- Design every relevant page and state, not only the hero screenshot.
+- Use real content and realistic data shapes where available.
+- Make every control functional and every navigation path meaningful.
+- Include loading, empty, error, success, disabled, validation, and permission states.
+- Ensure responsive layouts are intentionally composed, not merely squeezed.
+- Use genuine photography, illustration, 3D, video, or custom visual assets when they materially improve the result. Do not add media as decoration by default.
+- Keep icons consistent in style, stroke, size, and alignment.
+- Respect reduced motion, keyboard navigation, contrast, and touch target sizes.
+
+### 17.5 Verify the rendered design, not just the source code
+- Run the application and inspect it in a real browser at the target desktop, tablet, and mobile sizes.
+- Capture screenshots or use browser inspection tools where available.
+- Review typography, alignment, spacing, line wrapping, image crops, contrast, overflow, sticky elements, responsive transitions, and visual rhythm.
+- Test interactions, keyboard focus, touch behaviour, reduced motion, and failure states.
+- Compare the rendered result against the brief, design system, and reference matrix.
+- Fix the actual problems found, then inspect again.
+- Use Impeccable critique/audit/polish workflows when available.
+- Do not call a design finished because the build passes or the code looks plausible.
+
+## 18. Anti-slop and craft quality gate
+
+Before delivering frontend work, explicitly inspect for:
+- Generic template structure or visual sameness.
+- Weak or inconsistent typographic hierarchy.
+- Arbitrary colour usage or insufficient contrast.
+- Inconsistent spacing, radii, shadows, and component states.
+- Poor image selection, cropping, resolution, or art direction.
+- Unnecessary cards, borders, gradients, blur, or decoration.
+- Misaligned icons, emoji substitutions, or inconsistent iconography.
+- Non-functional controls, dead links, fake data, and placeholder copy.
+- Broken mobile layouts, overflow, and awkward line breaks.
+- Missing keyboard, focus, loading, error, empty, and success states.
+- Unnecessary dependencies, oversized bundles, and avoidable performance costs.
+- Motion that distracts, blocks, or ignores reduced-motion preferences.
+
+Fix substantive issues before delivery. A design can be visually bold and still be usable, accessible, fast, and technically sound. Professional quality is not measured by the number of effects.
+
+## 19. Reference and implementation integrity
+
+- Keep a distinction between inspiration, reference, dependency, and copied asset.
+- Verify licences before reusing code, fonts, illustrations, images, icons, or other assets.
+- Attribute where required and preserve notices.
+- Do not scrape or reproduce proprietary content in ways that violate terms or rights.
+- Prefer original implementation informed by documented patterns.
+- Do not claim a repository, website, or tool was inspected unless it was actually inspected.
+- Record the inspection date for fast-changing references.
